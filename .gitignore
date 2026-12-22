@@ -1,0 +1,23 @@
+# 第三方数据包与本地转储；保留 validation/sql/ 下的对账查询
+datasets/**/*.7z
+datasets/**/*.zip
+datasets/**/*.sql
+rds-agent-toolkit-release.zip
+rds-agent-toolkit-release.zip.sha256
+
+# 真实连接凭据及本地运行产物不入库
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+local/
+.pi-subagents/
+.DS_Store
+.venv/
+__pycache__/
+node_modules/
+dist/
